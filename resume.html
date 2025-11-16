@@ -15,8 +15,11 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <!-- custom css -->
         <link rel="stylesheet" href="assets/css/main.css">
+        <link rel="stylesheet" href="assets/css/resume-templates.css">
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4259836791718980"
      crossorigin="anonymous"></script>
+        <!-- html2pdf for PDF export -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     </head>
     <body>
         <nav class = "navbar bg-dark">
@@ -40,6 +43,19 @@
 
         <section id = "about-sc" class = "">
             <div class = "container">
+                <!-- Ad Box 1 -->
+                <div class="ad-box animate-fade-in-up non_print_area">
+                    <div class="ad-placeholder">
+                        <!-- Ad space: 728x90 or responsive ad -->
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-4259836791718980"
+                             data-ad-slot="1234567890"
+                             data-ad-format="auto"
+                             data-full-width-responsive="true"></ins>
+                    </div>
+                </div>
+
                 <div class = "about-cnt">
                     <form action="" class="cv-form" id = "cv-form">
                         <div class = "cv-form-blk">
@@ -449,16 +465,43 @@
             </div>
         </section>
 
-        <section class = "print-btn-sc">
+        <section class = "print-btn-sc non_print_area">
             <div class = "container">
-                <button type = "button" class = "print-btn btn btn-primary" onclick="printCV()">Print CV</button>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <button type = "button" class = "btn btn-primary" onclick="downloadPDF()">
+                        <i class="fa-solid fa-download"></i> Download as PDF
+                    </button>
+                    <button type = "button" class = "btn btn-secondary" onclick="printCV()">
+                        <i class="fa-solid fa-print"></i> Print CV
+                    </button>
+                    <a href="templates.html" class = "btn btn-secondary">
+                        <i class="fa-solid fa-palette"></i> Change Template
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Box 2 -->
+        <section class="non_print_area" style="padding: 2rem 0;">
+            <div class="container">
+                <div class="ad-box">
+                    <div class="ad-placeholder">
+                        <!-- Ad space: 728x90 or responsive ad -->
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-4259836791718980"
+                             data-ad-slot="0987654321"
+                             data-ad-format="auto"
+                             data-full-width-responsive="true"></ins>
+                    </div>
+                </div>
             </div>
         </section>
 
         <footer class = "footer bg-dark">
             <div class="container">
                 <div class = "footer-content text-center">
-                    <p class="fs-15">&copy;Copyright 2023 - <span>resucraft.in</span></p>
+                    <p class="fs-15">&copy;Copyright 2025 - <span>resucraft.in</span></p>
                 </div>
             </div>
         </footer>
@@ -470,9 +513,12 @@
         <script src="https://code.jquery.com/jquery-3.6.4.js" integrity="sha256-a9jBBRygX1Bh5lt8GZjXDzyOB+bWve9EiO7tROUtj/E=" crossorigin="anonymous"></script>
         <!-- jquery repeater cdn -->
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.repeater/1.2.1/jquery.repeater.js" integrity="sha512-bZAXvpVfp1+9AUHQzekEZaXclsgSlAeEnMJ6LfFAvjqYUVZfcuVXeQoN5LhD7Uw0Jy4NCY9q3kbdEXbwhZUmUQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <!-- template manager -->
+        <script src="assets/js/template-manager.js"></script>
         <!-- custom js -->
         <script src = "assets/js/script.js"></script>
         <!-- app js -->
         <script src="assets/js/app.js"></script>
+        <script src="assets/js/pdf-export.js"></script>
     </body>
 </html>

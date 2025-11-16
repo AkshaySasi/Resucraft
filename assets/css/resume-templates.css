@@ -1,0 +1,557 @@
+/* ===================================
+   RESUME TEMPLATES - ALL 10 DESIGNS
+   =================================== */
+
+/* Template Indicator Badge */
+.template-indicator {
+    background: var(--gradient-primary);
+    padding: 1.5rem 2rem;
+    margin-bottom: 3rem;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.template-name-badge {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--clr-white);
+    font-size: 1.6rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.template-name-badge i {
+    font-size: 2rem;
+}
+
+.template-name-badge strong {
+    font-weight: 700;
+}
+
+.change-template-link {
+    margin-left: auto;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.5rem 1.5rem;
+    border-radius: var(--radius-full);
+    color: var(--clr-white);
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 600;
+    transition: var(--transition);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.change-template-link:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* ===================================
+   TEMPLATE 1: PROFESSIONAL
+   (Modern Two-Column - Default)
+   =================================== */
+
+.template-professional {
+    /* This uses the default styling from main.css */
+}
+
+.template-professional .preview-cnt-l {
+    background: linear-gradient(180deg, var(--clr-primary-dark) 0%, var(--clr-primary) 100%);
+}
+
+.template-professional .preview-blk-title h3 {
+    color: var(--clr-primary);
+    border-bottom-color: var(--clr-primary);
+}
+
+/* ===================================
+   TEMPLATE 2: STANDARD
+   (Traditional Single Column)
+   =================================== */
+
+.template-standard {
+    grid-template-columns: 1fr !important;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.template-standard .preview-cnt-l {
+    display: none;
+}
+
+.template-standard .preview-cnt-r {
+    padding: 4rem;
+    background: var(--clr-white);
+}
+
+.template-standard .preview-blk-title h3 {
+    color: var(--clr-dark);
+    font-size: 2rem;
+    text-transform: uppercase;
+    border-bottom: 3px solid var(--clr-dark);
+    padding-bottom: 0.8rem;
+    margin-bottom: 2rem;
+}
+
+.template-standard .preview-blk {
+    margin-bottom: 3rem;
+}
+
+/* Add header for standard template */
+.template-standard::before {
+    content: attr(data-name);
+    display: block;
+    background: var(--clr-dark);
+    color: var(--clr-white);
+    padding: 3rem 4rem;
+    text-align: center;
+}
+
+/* ===================================
+   TEMPLATE 3: MONOTONE
+   (Minimal Black & White)
+   =================================== */
+
+.template-monotone {
+    grid-template-columns: 1fr !important;
+    background: var(--clr-white);
+    box-shadow: none;
+    border: 2px solid var(--clr-black);
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.template-monotone .preview-cnt-l {
+    display: none;
+}
+
+.template-monotone .preview-cnt-r {
+    padding: 4rem;
+    background: var(--clr-white);
+    color: var(--clr-black);
+}
+
+.template-monotone .preview-blk-title h3 {
+    color: var(--clr-black);
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--clr-black);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.template-monotone .preview-item-val {
+    color: var(--clr-black);
+}
+
+.template-monotone .educations-items .preview-item span:nth-child(4),
+.template-monotone .educations-items .preview-item span:nth-child(5),
+.template-monotone .experiences-items .preview-item span:nth-child(4),
+.template-monotone .experiences-items .preview-item span:nth-child(5) {
+    background: var(--clr-black);
+    color: var(--clr-white);
+}
+
+/* ===================================
+   TEMPLATE 4: DUAL COLOR
+   (Two Complementary Colors)
+   =================================== */
+
+.template-dual-color {
+    grid-template-columns: 1fr !important;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.template-dual-color .preview-cnt-l {
+    display: none;
+}
+
+.template-dual-color .preview-cnt-r {
+    padding: 0;
+    background: var(--clr-white);
+}
+
+/* Dual color header */
+.template-dual-color::before {
+    content: '';
+    display: block;
+    height: 200px;
+    background: linear-gradient(135deg, var(--clr-primary) 0%, var(--clr-accent) 100%);
+    position: relative;
+}
+
+.template-dual-color .preview-cnt-r {
+    padding: 4rem;
+}
+
+.template-dual-color .preview-blk-title h3 {
+    color: var(--clr-primary);
+    font-size: 2.2rem;
+    border-bottom: 3px solid var(--clr-accent);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.template-dual-color .preview-blk:nth-child(even) .preview-blk-title h3 {
+    color: var(--clr-accent);
+    border-bottom-color: var(--clr-primary);
+}
+
+/* ===================================
+   TEMPLATE 5: MODERN MINIMAL
+   (Clean with Lots of White Space)
+   =================================== */
+
+.template-modern-minimal {
+    grid-template-columns: 1fr !important;
+    background: #fafafa;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: none;
+}
+
+.template-modern-minimal .preview-cnt-l {
+    display: none;
+}
+
+.template-modern-minimal .preview-cnt-r {
+    padding: 6rem 5rem;
+    background: var(--clr-white);
+}
+
+.template-modern-minimal .preview-blk {
+    margin-bottom: 4rem;
+}
+
+.template-modern-minimal .preview-blk-title h3 {
+    color: var(--clr-dark);
+    font-size: 1.4rem;
+    font-weight: 400;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    border: none;
+    margin-bottom: 2.5rem;
+    opacity: 0.5;
+}
+
+.template-modern-minimal .preview-item {
+    margin-bottom: 2rem;
+    line-height: 2;
+}
+
+/* ===================================
+   TEMPLATE 6: CREATIVE
+   (Asymmetric Layout)
+   =================================== */
+
+.template-creative {
+    grid-template-columns: 40% 1fr;
+    background: var(--clr-white);
+}
+
+.template-creative .preview-cnt-l {
+    background: linear-gradient(180deg, var(--clr-accent) 0%, var(--clr-secondary) 100%);
+    order: 2;
+    padding: 4rem 3rem;
+}
+
+.template-creative .preview-cnt-r {
+    order: 1;
+    padding: 4rem 3rem;
+}
+
+.template-creative .preview-blk-title h3 {
+    color: var(--clr-accent);
+    border-bottom: 2px solid var(--clr-accent);
+    padding-bottom: 1rem;
+}
+
+.template-creative .preview-cnt-l .preview-blk-title h3 {
+    color: var(--clr-white);
+    border-bottom-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ===================================
+   TEMPLATE 7: EXECUTIVE
+   (Bold Header for Senior Roles)
+   =================================== */
+
+.template-executive {
+    grid-template-columns: 1fr !important;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.template-executive .preview-cnt-l {
+    display: none;
+}
+
+.template-executive .preview-cnt-r {
+    padding: 0;
+}
+
+/* Executive header */
+.template-executive::before {
+    content: '';
+    display: block;
+    height: 250px;
+    background: var(--clr-dark);
+    padding: 4rem;
+}
+
+.template-executive .preview-cnt-r {
+    padding: 4rem 5rem;
+    background: var(--clr-white);
+}
+
+.template-executive .preview-blk-title h3 {
+    color: var(--clr-dark);
+    font-size: 2.4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 4px solid var(--clr-dark);
+    padding-bottom: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.template-executive .preview-item {
+    font-size: 1.6rem;
+}
+
+/* ===================================
+   TEMPLATE 8: TECH/DEVELOPER
+   (Code-Inspired Design)
+   =================================== */
+
+.template-tech {
+    grid-template-columns: 1fr !important;
+    background: #1a1a1a;
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: 'Courier New', monospace;
+}
+
+.template-tech .preview-cnt-l {
+    display: none;
+}
+
+.template-tech .preview-cnt-r {
+    padding: 4rem;
+    background: #1a1a1a;
+    color: #00ff00;
+}
+
+.template-tech .preview-blk-title h3 {
+    color: #00ff00;
+    font-size: 1.8rem;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+    border: none;
+    margin-bottom: 2rem;
+}
+
+.template-tech .preview-blk-title h3::before {
+    content: '// ';
+    color: #666;
+}
+
+.template-tech .preview-item-val {
+    color: #00ff00;
+    font-family: 'Courier New', monospace;
+}
+
+.template-tech .preview-blk {
+    border-left: 3px solid #00ff00;
+    padding-left: 2rem;
+    margin-bottom: 3rem;
+}
+
+.template-tech .educations-items .preview-item span:nth-child(4),
+.template-tech .educations-items .preview-item span:nth-child(5),
+.template-tech .experiences-items .preview-item span:nth-child(4),
+.template-tech .experiences-items .preview-item span:nth-child(5) {
+    background: #00ff00;
+    color: #1a1a1a;
+}
+
+/* ===================================
+   TEMPLATE 9: TIMELINE
+   (Experience in Timeline Format)
+   =================================== */
+
+.template-timeline {
+    grid-template-columns: 1fr !important;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.template-timeline .preview-cnt-l {
+    display: none;
+}
+
+.template-timeline .preview-cnt-r {
+    padding: 4rem 4rem 4rem 6rem;
+    position: relative;
+}
+
+/* Timeline line */
+.template-timeline .preview-cnt-r::before {
+    content: '';
+    position: absolute;
+    left: 3rem;
+    top: 4rem;
+    bottom: 4rem;
+    width: 4px;
+    background: var(--clr-primary);
+}
+
+.template-timeline .preview-blk {
+    position: relative;
+    margin-bottom: 3rem;
+}
+
+/* Timeline dots */
+.template-timeline .preview-blk::before {
+    content: '';
+    position: absolute;
+    left: -3.5rem;
+    top: 0;
+    width: 16px;
+    height: 16px;
+    background: var(--clr-primary);
+    border-radius: 50%;
+    border: 4px solid var(--clr-white);
+    box-shadow: 0 0 0 4px var(--clr-primary);
+}
+
+.template-timeline .preview-blk-title h3 {
+    color: var(--clr-primary);
+    font-size: 2rem;
+    border: none;
+    margin-bottom: 1.5rem;
+}
+
+.template-timeline .preview-item {
+    padding-left: 1rem;
+    border-left: 2px solid var(--clr-light);
+    margin-bottom: 2rem;
+}
+
+/* ===================================
+   TEMPLATE 10: COMPACT
+   (Dense, Space-Efficient Layout)
+   =================================== */
+
+.template-compact {
+    grid-template-columns: 30% 1fr;
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.3rem;
+}
+
+.template-compact .preview-cnt-l {
+    background: var(--clr-light);
+    color: var(--clr-dark);
+    padding: 2rem 1.5rem;
+}
+
+.template-compact .preview-cnt-r {
+    padding: 2rem 2.5rem;
+}
+
+.template-compact .preview-blk {
+    margin-bottom: 1.5rem;
+    padding: 0;
+}
+
+.template-compact .preview-blk-title h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    color: var(--clr-dark);
+    border-bottom: 1px solid var(--clr-grey-light);
+    padding-bottom: 0.4rem;
+}
+
+.template-compact .preview-item {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.template-compact .preview-image {
+    width: 80px;
+    height: 80px;
+}
+
+.template-compact .preview-item-name {
+    font-size: 1.8rem;
+}
+
+/* ===================================
+   RESPONSIVE ADJUSTMENTS
+   =================================== */
+
+@media screen and (max-width: 992px) {
+    .template-creative {
+        grid-template-columns: 1fr !important;
+    }
+
+    .template-creative .preview-cnt-l {
+        order: 1;
+    }
+
+    .template-creative .preview-cnt-r {
+        order: 2;
+    }
+
+    .template-compact {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .template-name-badge {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .change-template-link {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+
+    .template-timeline .preview-cnt-r {
+        padding-left: 4rem;
+    }
+
+    .template-timeline .preview-cnt-r::before {
+        left: 1.5rem;
+    }
+
+    .template-timeline .preview-blk::before {
+        left: -2.2rem;
+    }
+}
+
+/* ===================================
+   PRINT STYLES FOR ALL TEMPLATES
+   =================================== */
+
+@media print {
+    .template-indicator,
+    .change-template-link {
+        display: none !important;
+    }
+
+    .preview-cnt {
+        box-shadow: none !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+    }
+}
